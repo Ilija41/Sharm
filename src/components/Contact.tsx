@@ -26,7 +26,7 @@ export function Contact() {
                   <MapPin className="w-6 h-6 text-rose-900" />
                 </div>
                 <div>
-                  <h4 className="mb-1">Location</h4>
+                  <h4 className="mb-1">Lokacija</h4>
                   <p className="text-gray-600">Veljka Dugoševića 32, Petrovac na Mlavi 12300 </p>
                 </div>
               </button>
@@ -42,7 +42,7 @@ export function Contact() {
                   <Phone className="w-6 h-6 text-rose-900" />
                 </div>
                 <div>
-                  <h4 className="mb-1">Phone</h4>
+                  <h4 className="mb-1">Telefon</h4>
                   <p className="text-gray-600">+381 62 1500 625</p>
                 </div>
               </button>

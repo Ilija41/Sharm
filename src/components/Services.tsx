@@ -33,7 +33,7 @@ const services = [
     image: 'https://www.kinesthetic.rs/images/articles/services/studio_kinesthetic_baner_medicinski_pedikir.jpg'
   },
   {
-    title: 'Relax masaze',
+    title: 'Relax masaže',
     description: 'Opusti telo i um uz naše relax masaže koje oslobađaju napetost i vraćaju energiju. Kroz nežne pokrete i pažljivo odabrane tehnike, pomažemo da se oslobodiš stresa i napetosti mišića. Idealno za trenutke odmora, ravnoteže i potpunog užitka.',
     icon: Flower,
     image: 'https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwxfHx8fDE3NjI4NjA3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral'

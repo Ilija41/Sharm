@@ -42,7 +42,7 @@ export function Footer() {
 
           {/* Social & Info */}
           <div>
-            <h4 className="mb-4">Connect With Us</h4>
+            <h4 className="mb-4">Zapratite nas</h4>
             <div className="flex gap-4 mb-4">
               <a 
                 href="http://instagram.com/frizerskokozmeticki_salon_sarm/" 
