@@ -9,33 +9,33 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl mb-4">SARM</h3>
+            <h3 className="text-2xl mb-4">ŠARM</h3>
             <p className="text-rose-200 mb-4">
               Frizersko Kozmetički Salon
             </p>
             <p className="text-rose-200 text-sm">
-              Your trusted beauty and wellness destination
+              Vaša pouzdana destinacija za lepotu i blagostanje
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="mb-4">Quick Links</h4>
+            <h4 className="mb-4">Brzi Linkovi</h4>
             <ul className="space-y-2 text-rose-200">
               <li>
-                <a href="#home" className="hover:text-white transition-colors">Home</a>
+                <a href="#home" className="hover:text-white transition-colors">Početna</a>
               </li>
               <li>
-                <a href="#services" className="hover:text-white transition-colors">Services</a>
+                <a href="#services" className="hover:text-white transition-colors">Usluge</a>
               </li>
               <li>
-                <a href="#about" className="hover:text-white transition-colors">About</a>
+                <a href="#about" className="hover:text-white transition-colors">O nama</a>
               </li>
               <li>
-                <a href="#gallery" className="hover:text-white transition-colors">Gallery</a>
+                <a href="#gallery" className="hover:text-white transition-colors">Galerija</a>
               </li>
               <li>
-                <a href="#contact" className="hover:text-white transition-colors">Contact</a>
+                <a href="#contact" className="hover:text-white transition-colors">Kontakt</a>
               </li>
             </ul>
           </div>

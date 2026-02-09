@@ -15,7 +15,7 @@ export function Hero() {
 
       {/* Content */}
       <div className="relative z-10 text-center text-white px-4">
-        <h1 className="text-5xl md:text-7xl mb-6 tracking-wide">SHARM</h1>
+        <h1 className="text-5xl md:text-7xl mb-6 tracking-wide">ŠARM</h1>
         <p className="text-xl md:text-2xl mb-4 tracking-wide">Frizersko Kozmetički Salon</p>
         <p className="text-lg md:text-xl max-w-2xl mx-auto opacity-90">
           Gde se lepota susreće sa elegancijom. Doživite vrhunske usluge za kosu, lepotu i velnes.

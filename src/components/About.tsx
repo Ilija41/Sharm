@@ -57,32 +57,32 @@ export function About() {
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-4">
               <div className="h-48 bg-rose-100 rounded-lg overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1712641970791-ea9a566c93bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGVsZWdhbnR8ZW58MXx8fHwxNzYyOTM5Mjc0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                  alt="Salon"
+                <img
+                  src="/slika1.png"
+                  alt="Slika 1"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="h-64 bg-rose-100 rounded-lg overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1605980625982-b128a7e7fde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYWlyJTIwY29sb3IlMjBzYWxvbnxlbnwxfHx8fDE3NjI5MTA0MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                  alt="Hair coloring"
+                <img
+                  src="/slika2.png"
+                  alt="Slika 2"
                   className="w-full h-full object-cover"
                 />
               </div>
             </div>
             <div className="space-y-4 pt-8">
               <div className="h-64 bg-rose-100 rounded-lg overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1664549761426-6a1cb1032854?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjB0cmVhdG1lbnQlMjB3b21hbnxlbnwxfHx8fDE3NjI4NDcxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                  alt="Beauty treatment"
+                <img
+                  src="/slika3.png"
+                  alt="Slika 3"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="h-48 bg-rose-100 rounded-lg overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1759134155377-4207d89b39ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBoYWlyJTIwc2Fsb24lMjBpbnRlcmlvcnxlbnwxfHx8fDE3NjI4NDk5ODN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                  alt="Salon interior"
+                <img
+                  src="/slika4.png"
+                  alt="Slika 4"
                   className="w-full h-full object-cover"
                 />
               </div>

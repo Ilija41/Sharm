@@ -18,7 +18,7 @@ export function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="flex items-center">
-            <h1 className="text-2xl tracking-wide text-rose-900">SHARM</h1>
+            <img src="/favicon.png" alt="SARM" className="h-10" />
           </div>
 
           {/* Desktop Navigation */}

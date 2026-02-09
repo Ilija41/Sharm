@@ -24,13 +24,13 @@ const services = [
     title: 'Keratin Tretmani',
     description: 'Uživaj u svilenkasto glatkoj, zdravoj i sjajnoj kosi uz naš Keratin Čoko Koko tretman — kombinaciju keratina i prirodnih kokosovih i kakao ekstrakata. Ovaj luksuzni tretman dubinski obnavlja oštećenu kosu, smanjuje lomljenje i neželjeni volumen, a pri tome zadržava prirodan izgled i mekoću u trajanju do 6 meseci.',
     icon: Droplet,
-    image: 'https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwxfHx8fDE3NjI4NjA3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral'
+    image: 'https://static.sredime.rs/image/photo/1/8/a/7/9/d/99217_sm.jpg'
   },
   {
     title: 'Pedikir',
     description: 'Uživaj u savršeno negovanim stopalima uz klasični i medicinski pedikir. Pružamo stručnu negu kod problema kao što su kurije oko i urasli nokti, uz korišćenje sigurnih i efikasnih tehnika. Naš tim obezbeđuje potpunu udobnost, mekoću i zdrav izgled tvojih stopala nakon svakog tretmana.',
     icon: Footprints,
-    image: 'https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwxfHx8fDE3NjI4NjA3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral'
+    image: 'https://www.kinesthetic.rs/images/articles/services/studio_kinesthetic_baner_medicinski_pedikir.jpg'
   },
   {
     title: 'Relax masaze',

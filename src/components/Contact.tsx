@@ -15,35 +15,53 @@ export function Contact() {
           {/* Contact Information */}
           <div>
             <div className="space-y-6 mb-8">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0">
+              {/* Location */}
+              <button
+                onClick={() => {
+                  window.open('https://maps.google.com/maps?q=Veljka+Dugosevica+32+Petrovac+na+Mlavi+12300', '_blank');
+                }}
+                className="w-full text-left flex items-start gap-4 hover:opacity-75 transition-opacity"
+              >
+                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0 cursor-pointer">
                   <MapPin className="w-6 h-6 text-rose-900" />
                 </div>
                 <div>
                   <h4 className="mb-1">Location</h4>
                   <p className="text-gray-600">Veljka Dugoševića 32, Petrovac na Mlavi 12300 </p>
                 </div>
-              </div>
+              </button>
 
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0">
+              {/* Phone */}
+              <button
+                onClick={() => {
+                  window.location.href = 'tel:+381621500625';
+                }}
+                className="w-full text-left flex items-start gap-4 hover:opacity-75 transition-opacity"
+              >
+                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0 cursor-pointer">
                   <Phone className="w-6 h-6 text-rose-900" />
                 </div>
                 <div>
                   <h4 className="mb-1">Phone</h4>
                   <p className="text-gray-600">+381 62 1500 625</p>
                 </div>
-              </div>
+              </button>
 
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0">
+              {/* Email */}
+              <button
+                onClick={() => {
+                  window.location.href = 'mailto:sharm@gmail.com';
+                }}
+                className="w-full text-left flex items-start gap-4 hover:opacity-75 transition-opacity"
+              >
+                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0 cursor-pointer">
                   <Mail className="w-6 h-6 text-rose-900" />
                 </div>
                 <div>
                   <h4 className="mb-1">Email</h4>
                   <p className="text-gray-600">sharm@gmail.com</p>
                 </div>
-              </div>
+              </button>
 
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center flex-shrink-0">
