@@ -22,7 +22,7 @@ const services = [
   },
   {
     title: 'Keratin Tretmani',
-    description: 'Uživaj u svilenkasto glatkoj, zdravoj i sjajnoj kosi uz naš Keratin Čoko Koko tretman — kombinaciju keratina i prirodnih kokosovih i kakao ekstrakata. Ovaj luksuzni tretman dubinski obnavlja oštećenu kosu, smanjuje lomljenje i neželjeni volumen, a pri tome zadržava prirodan izgled i mekoću u trajanju do 6 meseci.',
+    description: 'Uživaj u svilenkasto glatkoj, zdravoj i sjajnoj kosi uz naš Keratin Čoko Koko tretman — kombinaciju keratina i prirodnih kokosovih i kakao ekstrata. Ovaj luksuzni tretman dubinski obnavlja oštećenu kosu, smanjuje lomljenje i neželjeni volumen, a pri tome zadržava prirodan izgled i mekoću u trajanju do 6 meseci.',
     icon: Droplet,
     image: 'https://static.sredime.rs/image/photo/1/8/a/7/9/d/99217_sm.jpg'
   },
