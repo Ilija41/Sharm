@@ -27,7 +27,7 @@ export function About() {
           <div>
             <h2 className="text-4xl md:text-5xl mb-6 text-rose-900">Nešto o nama</h2>
             <p className="text-lg text-gray-600 mb-6">
-              Frizersko-kozmetički salon Sarm je vaša vrhunska destinacija za lepotu i blagostanje. Posvećeni smo tome da izgledate i osećate se najbolje što možete.
+              Frizersko-kozmetički salon Šarm je vaša vrhunska destinacija za lepotu i blagostanje. Posvećeni smo tome da izgledate i osećate se najbolje što možete.
             </p>
             <p className="text-lg text-gray-600 mb-8">
              Naš salon kombinuje moderne tehnike sa bezvremenskom elegancijom, nudeći kompletan asortiman usluga, od frizure i farbanja do šminke, nege noktiju i opuštajućih masaža.

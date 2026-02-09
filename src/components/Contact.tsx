@@ -69,11 +69,10 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="mb-1">Radno vreme</h4>
-                  <p className="text-gray-600">Pon - Uto: 8:00 - 19:00 </p>
-                  <p className="text-gray-600">Čet - Pet: 8:00 - 19:00 </p>
+                  <p className="text-gray-600">Pon - Pet: 8:00 - 14:00  i 17:00 - 19:00</p>
                   <p className="text-gray-600">Sre: 8:00 - 14:00 </p>
-                  <p className="text-gray-600">Sub: 8:00 - 19:00 </p>
-                  <p className="text-gray-600">Ned: Closed</p>
+                  <p className="text-gray-600">Sub: 8:00 - 14:00 </p>
+                  <p className="text-gray-600">Ned: Neradni dan</p>
                 </div>
               </div>
             </div>
