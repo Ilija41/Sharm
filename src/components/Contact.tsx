@@ -72,7 +72,7 @@ export function Contact() {
                   <p className="text-gray-600">Pon - Pet: 8:00 - 14:00  i 17:00 - 19:00</p>
                   <p className="text-gray-600">Sre: 8:00 - 14:00 </p>
                   <p className="text-gray-600">Sub: 8:00 - 14:00 </p>
-                  <p className="text-gray-600">Ned: Neradni dan</p>
+                  <p className="text-gray-600">Ned: Na zakazivanje</p>
                 </div>
               </div>
             </div>
