@@ -18,7 +18,7 @@ export function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="flex items-center">
-            <img src="/favicon.png" alt="Šarm" className="h-10" />
+            <img src="/favicon.png" alt="Šarm - Frizersko kozmetički salon Petrovac na Mlavi" className="h-10" />
           </div>
 
           {/* Desktop Navigation */}
@@ -74,19 +74,19 @@ export function Header() {
           <div className="md:hidden py-4 border-t border-gray-200">
             <nav className="flex flex-col gap-4">
               <button onClick={() => scrollToSection('home')} className="text-gray-700 hover:text-rose-900 transition-colors text-left">
-                Home
+                Početna
               </button>
               <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-rose-900 transition-colors text-left">
-                Services
+                Usluge
               </button>
               <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-rose-900 transition-colors text-left">
-                About
+                O nama
               </button>
               <button onClick={() => scrollToSection('gallery')} className="text-gray-700 hover:text-rose-900 transition-colors text-left">
-                Gallery
+                Galerija
               </button>
               <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-rose-900 transition-colors text-left">
-                Contact
+                Kontakt
               </button>
               <div className="flex items-center gap-4 pt-4 border-t border-gray-200">
                 <a 

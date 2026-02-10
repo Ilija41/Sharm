@@ -3,17 +3,17 @@ import { Award, Heart, Users } from 'lucide-react';
 const features = [
   {
     icon: Award,
-    title: 'Expert Team',
+    title: 'Stručan tim',
     description: 'Naši vešti stručnjaci u svaku uslugu unose dugogodišnje iskustvo i strast'
   },
   {
     icon: Heart,
-    title: 'Premium Care',
+    title: 'Premium nega',
     description: 'Koristimo samo najfinije proizvode i tehnike kako bismo osigurali izuzetne rezultate'
   },
   {
     icon: Users,
-    title: 'Personalized Service',
+    title: 'Personalizovana usluga',
     description: 'Svaki klijent dobija individualnu pažnju i prilagođene tretmane'
   }
 ];
@@ -27,7 +27,7 @@ export function About() {
           <div>
             <h2 className="text-4xl md:text-5xl mb-6 text-rose-900">Nešto o nama</h2>
             <p className="text-lg text-gray-600 mb-6">
-              Frizersko-kozmetički salon Šarm je vaša vrhunska destinacija za lepotu i blagostanje. Posvećeni smo tome da izgledate i osećate se najbolje što možete.
+              Frizersko-kozmetički salon Šarm u Petrovcu na Mlavi je vaša vrhunska destinacija za lepotu i blagostanje. Posvećeni smo tome da izgledate i osećate se najbolje što možete.
             </p>
             <p className="text-lg text-gray-600 mb-8">
              Naš salon kombinuje moderne tehnike sa bezvremenskom elegancijom, nudeći kompletan asortiman usluga, od frizure i farbanja do šminke, nege noktiju i opuštajućih masaža.
@@ -59,14 +59,14 @@ export function About() {
               <div className="h-48 bg-rose-100 rounded-lg overflow-hidden">
                 <img
                   src="/slika1.png"
-                  alt="Slika 1"
+                  alt="Salon Šarm Petrovac na Mlavi - frizerske usluge"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="h-64 bg-rose-100 rounded-lg overflow-hidden">
                 <img
                   src="/slika2.png"
-                  alt="Slika 2"
+                  alt="Kozmetički salon Šarm - profesionalna nega lepote"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -75,14 +75,14 @@ export function About() {
               <div className="h-64 bg-rose-100 rounded-lg overflow-hidden">
                 <img
                   src="/slika3.png"
-                  alt="Slika 3"
+                  alt="Šarm salon - moderni tretmani za kosu i lepotu"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="h-48 bg-rose-100 rounded-lg overflow-hidden">
                 <img
                   src="/slika4.png"
-                  alt="Slika 4"
+                  alt="Frizerski salon Šarm Petrovac - enterijer i atmosfera"
                   className="w-full h-full object-cover"
                 />
               </div>

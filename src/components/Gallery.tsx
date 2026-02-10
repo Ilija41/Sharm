@@ -4,27 +4,27 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 const galleryImages = [
   {
     url: '/kosa.png',
-    alt: 'Kosa'
+    alt: 'Stilizovanje kose u salonu Šarm Petrovac na Mlavi'
   },
   {
     url: '/sminka.png',
-    alt: 'Šminkanje'
+    alt: 'Profesionalno šminkanje - salon Šarm Petrovac'
   },
   {
     url: '/manikir.png',
-    alt: 'Manikir'
+    alt: 'Manikir i nega noktiju - frizerski salon Šarm'
   },
   {
     url: '/kreatin.png',
-    alt: 'Keratin Tretman'
+    alt: 'Keratin tretman za kosu - salon Šarm Petrovac na Mlavi'
   },
   {
     url: '/tamy.png',
-    alt: 'Tamy'
+    alt: 'Rad salona Šarm - frizure Petrovac na Mlavi'
   },
   {
     url: '/riba1.png',
-    alt: 'Riba'
+    alt: 'Galerija radova frizerskog salona Šarm Petrovac'
   }
 ];
 
@@ -55,7 +55,7 @@ export function Gallery() {
               />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 flex items-center justify-center">
                 <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  View
+                  Pogledaj
                 </span>
               </div>
             </div>
@@ -77,7 +77,7 @@ export function Gallery() {
           </button>
           <img 
             src={selectedImage} 
-            alt="Gallery" 
+            alt="Galerija radova salona Šarm Petrovac na Mlavi"
             className="max-w-full max-h-full object-contain"
           />
         </div>
